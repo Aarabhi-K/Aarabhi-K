@@ -1,42 +1,47 @@
 # Welcome to My Analytics Portfolio
 
-I am a Financial Analyst with a Master's degree in Business Analytics and professional experience in financial analysis, business intelligence, forecasting, and data-driven decision-making.
+Data analytics professional with a Master's degree in Business Analytics and experience in transforming complex datasets into meaningful business insights.
+
+Passionate about data analytics, business intelligence, statistical analysis, automation, and data science.
 
 ## Technical Skills
 
-- SQL and BigQuery
+- SQL & BigQuery
+- Python & Pandas (developing)
 - Tableau
 - Microsoft Excel
 - Power Query
-- Python and Pandas (developing)
 - Statistical Analysis
 
 ## Areas of Expertise
 
-- Financial Analytics
+- Data Analysis
 - Business Intelligence
-- Revenue and Expense Analysis
-- Budgeting and Forecasting
 - Data Visualization
+- Exploratory Data Analysis
+- Data Cleaning & Transformation
+- Revenue & Performance Analysis
+- Forecasting
 - Data Automation
 
 ## Featured Projects
 
 ### [Retail Sales Analysis](https://github.com/Aarabhi-K/retail-sales-analysis)
 
-End-to-end retail sales analysis using MySQL and Tableau, covering data cleaning, sales KPIs, revenue trends, product performance, customer behavior, and geographic analysis.
+End-to-end retail sales analysis covering sales performance, customer behavior, revenue trends, product demand, and geographic analysis.
 
-**Tools:** MySQL | SQL | Tableau
+Tools: MySQL | SQL | Tableau
 
-[View Interactive Tableau Dashboard](https://public.tableau.com/app/profile/arabhi.kothamangalath.mana/viz/RetailSalesAnalysis_17961937368940/Dashboard1)
+[View Interactive Dashboard](https://public.tableau.com/app/profile/arabhi.kothamangalath.mana/viz/RetailSalesAnalysis_17961937368940/Dashboard1)
 
 ## Currently Learning
 
 - Advanced SQL
-- Python for Data Analysis
-- Machine Learning
+- Python for Data Analytics
+- Applied Statistics
 - Predictive Analytics
+- Machine Learning
 
-## Career Interests
+## Connect With Me
 
-Data Analytics | Business Intelligence | Financial Analytics | Data Science
+[Tableau Portfolio](https://public.tableau.com/app/profile/arabhi.kothamangalath.mana)
