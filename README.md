@@ -1,6 +1,6 @@
-# Hi, I'm Arabhi :)
+# Hi, I'm Arabhi 👋
 
-**Financial Analyst (FP&A) | AR & Financial Reporting | SQL, Power BI, Tableau, BigQuery | MS Business Analytics**
+**Data Analytics Professional | MS Business Analytics | SQL, Python, Tableau, Power BI & BigQuery | Business Intelligence & Data Automation**
 
 📍 Sacramento, CA  
 🔗 [LinkedIn](https://www.linkedin.com/in/arabhi-kr/) · [Tableau Public](https://public.tableau.com/app/profile/arabhi.kothamangalath.mana)
@@ -9,27 +9,28 @@
 
 ## About Me
 
-Financial analyst with an MS in Business Analytics from the University of Texas at Dallas. I work in FP&A, financial reporting and accounts receivable analysis, and I use SQL, Power Query and BI tools to turn financial data into clear insights.
-
-## What I Do
-
-- Budgeting, forecasting and P&L reporting
-- Month-end close and variance analysis
-- Accounts receivable, credit balances and bad debt analysis
-- Executive reporting, KPI development and dashboards
-- Reporting automation with Power Query and SQL
+Data analytics professional with a Master's in Business Analytics from the University of Texas at Dallas. I have 6 years of experience in data analysis, business intelligence, financial reporting and automation. I use SQL, Python and BI tools to turn raw data into dashboards and insights that help teams make decisions. I am building toward a career in data analytics and data science.
 
 ## Technical Skills
 
 | Category | Skills |
 | --- | --- |
-| Finance | FP&A, Financial Reporting, AR Analysis, Month-End Close, Variance Analysis |
-| Databases | SQL, MySQL, Google BigQuery |
-| BI & Visualization | Power BI, Tableau, Tableau Public |
+| Databases | SQL (including window functions), MySQL, Google BigQuery |
+| Programming | Python, Pandas, Jupyter Notebooks |
+| Data Visualization | Tableau, Tableau Public, Power BI |
 | Data Transformation | Excel, Power Query, Power Pivot |
-| Programming | Python, Pandas |
-| ERP / Systems | NetSuite, Salesforce |
+| Analytics | Statistical Analysis, Exploratory Data Analysis |
 | Version Control | GitHub |
+
+## Areas of Expertise
+
+- Data Analysis & Business Intelligence
+- Data Cleaning & Transformation
+- Data Visualization & Dashboard Development
+- KPI Development & Performance Reporting
+- Revenue & Profitability Analysis
+- Budgeting & Forecasting
+- Reporting Automation
 
 ## Featured Projects
 
