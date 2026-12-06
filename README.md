@@ -1,4 +1,4 @@
-# Hi, I'm Arabhi 👋
+# Hi, I'm Arabhi :)
 
 **Data Analytics Professional | MS Business Analytics | SQL, Python, Tableau, Power BI & BigQuery | Business Intelligence & Data Automation**
 
