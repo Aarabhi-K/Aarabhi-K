@@ -2,7 +2,7 @@
 
 ## About Me
 
-Data analytics professional with a Master's in Business Analytics from the University of Texas at Dallas. Experienced in data analysis, business intelligence, financial reporting, forecasting, and reporting automation.
+Data analytics professional with a Master's in Business Analytics from the University of Texas at Dallas. Experienced in data analysis, business intelligence, financial reporting, and automation, with a growing interest in data science and machine learning.
 
 ## Technical Skills
 
