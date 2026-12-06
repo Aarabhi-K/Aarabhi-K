@@ -1,4 +1,4 @@
-# Hi, I'm Arabhi 👋
+# Hi, I'm Arabhi :)
 
 **Financial Analyst (FP&A) | AR & Financial Reporting | SQL, Power BI, Tableau, BigQuery | MS Business Analytics**
 
